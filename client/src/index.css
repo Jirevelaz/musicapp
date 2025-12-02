@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rym-dark: #121212;
+  --color-rym-card: #1e1e1e;
+  --color-rym-accent: #3b82f6;
+  --color-rym-text: #e5e5e5;
+  --color-rym-muted: #a3a3a3;
+
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-rym-dark text-rym-text font-sans;
+}
